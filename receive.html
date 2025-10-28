@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Receive Money</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="manifest" href="manifest.json">
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+  
+  <div class="header">
+    <a href="dashboard.html" class="header-back">&lt; Back</a>
+    <h2>Receive Money</h2>
+  </div>
+
+  <div class="container">
+    <div classs="card">
+      <div class="qr-container">
+        <p>Scan this QR code to receive money.</p>
+        <div id="receive-qr-code">
+          </div>
+        <p>Your Wallet ID:</p>
+        <strong id="user-email-display">Loading...</strong>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/wallet.js"></script>
+</body>
+</html>

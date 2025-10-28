@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Pay Online</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="manifest" href="manifest.json">
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+</head>
+<body>
+  
+  <div class="header">
+    <a href="dashboard.html" class="header-back">&lt; Back</a>
+    <h2>Scan to Pay</h2>
+  </div>
+
+  <div id="scanner-container">
+    <video id="scanner-video" playsinline></video>
+    <canvas id="scanner-canvas" class="hidden"></canvas>
+    
+    <div id="scanner-overlay">
+      <div class="scanner-box"></div>
+    </div>
+    
+    <p id="scan-message">Align QR code within the frame</p>
+  </div>
+
+  <script type="module" src="js/wallet.js"></script>
+</body>
+</html>
